@@ -1,0 +1,1 @@
+# altolingo-privacy
